@@ -1,0 +1,21 @@
+{
+  "name": "brochetas-mtr-web",
+  "version": "1.0.0",
+  "description": "Landing Page Premium y Menú Digital de Brochetas MTR - Comida al Carbón",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server ./ -p 3000"
+  },
+  "keywords": [
+    "brochetas",
+    "mtr",
+    "monteria",
+    "comida-al-carbon",
+    "menu-digital"
+  ],
+  "author": "Antigravity AI",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
